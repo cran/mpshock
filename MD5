@@ -1,8 +1,8 @@
-fcb1c4af29ee79a3cb13f8da67a86fd4 *DESCRIPTION
+34b208e4328cf323977d5498a8d7a81c *DESCRIPTION
 50c79094b09c2f83ff2f21e80ebd0766 *LICENSE
 c59dd9c355867caa9fc26355d4c08f01 *NAMESPACE
-3ab1b44141a3d3caf8259704fe684a04 *NEWS.md
-d474046bdd7e723d23d51e3d430a13d0 *R/data.R
+34f352555fb6be772c84e91e167412d3 *NEWS.md
+7887a729f5d08431e65eaab49e63ebc0 *R/data.R
 d00541f0fe05b33529f555215cd20498 *R/mp_align.R
 8229bdce4045bc90bb822d9c12bf374e *R/mp_cumulate.R
 18ac1bcebcf13707e13f8e7ba3b4ae2e *R/mp_list.R
@@ -11,8 +11,8 @@ e4a3752037f3eeed6a9f7f4341859f42 *R/mp_source.R
 ebf09d2d76fd293261dae671484db687 *R/mp_to_quarterly.R
 2b0e025a4402451c8dae8c11eac04a1b *R/mpshock-package.R
 d487ab47dd1669e88797ab5b1ae9c4d0 *R/print.R
-00a7a6cac24ff3eebc8510bd7ab56c44 *R/utils.R
-4ab8ee0aec2cf4f98c91599fa53abc73 *README.md
+0e98af36a72b9cea23ea8566ab8a98c3 *R/utils.R
+013dd9eb0cea6f1547478b758b7fa8b4 *README.md
 76e123f5dcc8dee07678412adc0a2a84 *build/partial.rdb
 71c43284ec6fc9c54e9b1433d57a5712 *data/bauer_swanson.rda
 7910ff202ab56d29c36956e5028e650e *data/beckers_au.rda
@@ -27,8 +27,8 @@ d487ab47dd1669e88797ab5b1ae9c4d0 *R/print.R
 dfa7e293f39c16f7eb06277b3cf09db3 *data/nakamura_steinsson.rda
 4faf93c8b45382577999909e749bd4c7 *data/ukmpd.rda
 146f060b8145e2bc4e32077f0552f5ea *data/wu_xia.rda
-36cc1a985de02d4e315a0136f71ece67 *inst/CITATION
-a1c401e511ce73b2936afa7387d9bcd2 *man/bauer_swanson.Rd
+bedeedd7ce334bd647fd2124930d5d9c *inst/CITATION
+ed361bd7db226e44a27ee9260f370d24 *man/bauer_swanson.Rd
 97d9b95555a0d0fc1edafb2e483b8431 *man/beckers_au.Rd
 da4d1c14a771cebc6ec9ea9a43c4197e *man/cesa_bianchi_uk.Rd
 c86b6a647d3c7571a74fa88efccfea62 *man/cloyne_hurtgen_uk.Rd
@@ -44,7 +44,7 @@ b8361ba4ec50198f92b0c8572ae10812 *man/mp_list.Rd
 8305b49e7031f718b67ed686226eb5f6 *man/mp_shock.Rd
 2a8ccec33c4ac53bddbf1a12588deaa2 *man/mp_source.Rd
 20ceca5191ce934c219a463359216410 *man/mp_to_quarterly.Rd
-1fe00e3a77fa79a3e9813931033c6d6d *man/mpshock-package.Rd
+8aaae05b38f31b21dac795c0c47dea15 *man/mpshock-package.Rd
 0fe96e2ed254fa89899198ac77b393a5 *man/nakamura_steinsson.Rd
 8cda28dbe00dccdab1d2ed21ec09891e *man/print.mp_shock.Rd
 799c76ae68bd7adb8de3b3125ea30874 *man/ukmpd.Rd

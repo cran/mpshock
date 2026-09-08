@@ -1,9 +1,10 @@
 # mpshock
 
 <!-- badges: start -->
-[![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![CRAN status](https://www.r-pkg.org/badges/version/mpshock)](https://CRAN.R-project.org/package=mpshock) [![CRAN downloads](https://cranlogs.r-pkg.org/badges/mpshock)](https://cran.r-project.org/package=mpshock) [![Total Downloads](https://cranlogs.r-pkg.org/badges/grand-total/mpshock)](https://CRAN.R-project.org/package=mpshock) [![Lifecycle: stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 <!-- badges: end -->
+
+A technical working paper for this package can be found [here](https://charlescoverdale.github.io/files/coverdale_mpshock_2026.pdf).
 
 Monetary policy shock and stance series for the United States, United Kingdom, and Australia, bundled in R.
 
@@ -22,10 +23,9 @@ Those series live today as XLS and CSV files scattered across individual authors
 ## Installation
 
 ```r
-# Once accepted by CRAN
 install.packages("mpshock")
 
-# Development version from GitHub
+# Or install the development version from GitHub
 # install.packages("devtools")
 devtools::install_github("charlescoverdale/mpshock")
 ```
@@ -189,7 +189,7 @@ head(panel)
 cor(panel$shock_ns, panel$shock_bs, use = "pairwise.complete.obs")
 ```
 
-A correlation in the 0.4 to 0.7 range is typical: the series agree on the biggest FOMC surprises but diverge on the harder-to-classify meetings. Papers should report IRF results under at least two shock series for robustness (Aeberhardt, Bruno, and Fidora 2024, FEDS working paper).
+A correlation in the 0.4 to 0.7 range is typical: the series agree on the biggest FOMC surprises but diverge on the harder-to-classify meetings. Papers should report IRF results under at least two shock series for robustness (Brennan, Jacobson, Matthes, and Walker 2024, FEDS 2024-011).
 
 ## Series included in v0.1.0
 
@@ -238,7 +238,7 @@ Users should be aware of a few caveats. Each per-series help file (`?nakamura_st
 * Romer and Romer (2004) US narrative shocks.
 * Bolhuis, Das, and Yao (2024 IMF WP) cross-country panel of 29 central banks' HFI shocks.
 * A vignette reproducing a Gertler-Karadi (2015) style impulse response using `mpshock` plus `lpirfs`.
-* Aeberhardt, Bruno, and Fidora (2024) cross-series comparison helper.
+* Brennan, Jacobson, Matthes, and Walker (2024) cross-series comparison helper.
 
 ## Functions
 
@@ -264,7 +264,7 @@ Series citations:
 | Series | Reference | DOI |
 |---|---|---|
 | `nakamura_steinsson` | Nakamura and Steinsson (2018). *Quarterly Journal of Economics* 133(3): 1283-1330. | [10.1093/qje/qjy004](https://doi.org/10.1093/qje/qjy004) |
-| `bauer_swanson` | Bauer and Swanson (2023). *American Economic Review* 113(3): 664-700. | [10.1257/aer.20201220](https://doi.org/10.1257/aer.20201220) |
+| `bauer_swanson` | Bauer and Swanson (2023). *NBER Macroeconomics Annual* 37: 87-155. | [10.1086/723574](https://doi.org/10.1086/723574) |
 | `gss_target`, `gss_path` | Swanson (2021). *Journal of Monetary Economics* 118: 32-53. | [10.1016/j.jmoneco.2020.09.003](https://doi.org/10.1016/j.jmoneco.2020.09.003) |
 | `jarocinski_karadi_mp`, `jarocinski_karadi_cbi` | Jarocinski and Karadi (2020). *AEJ: Macroeconomics* 12(2): 1-43. | [10.1257/mac.20180090](https://doi.org/10.1257/mac.20180090) |
 | `miranda_agrippino_ricco` | Miranda-Agrippino and Ricco (2021). *AEJ: Macroeconomics* 13(3): 74-107. | [10.1257/mac.20180124](https://doi.org/10.1257/mac.20180124) |
@@ -279,14 +279,15 @@ Original two-factor GSS: Gurkaynak, Sack, and Swanson (2005), *International Jou
 
 ## Related packages
 
-| Package | What it covers |
+| Package | Description |
 |---|---|
 | [`fred`](https://github.com/charlescoverdale/fred) | Federal Reserve Economic Data (US macro inputs for IRFs and LPs) |
-| [`nowcast`](https://github.com/charlescoverdale/nowcast) | Economic nowcasting with bridge equations |
-| [`inflationkit`](https://github.com/charlescoverdale/inflationkit) | CPI decomposition, persistence, Phillips curve |
-| [`yieldcurves`](https://github.com/charlescoverdale/yieldcurves) | Nelson-Siegel and Svensson yield curves |
-| [`readecb`](https://github.com/charlescoverdale/readecb) | European Central Bank data (Euro-area IRF panels) |
 | [`boe`](https://github.com/charlescoverdale/boe) | Bank of England data (UK rates and financial conditions) |
+| [`readecb`](https://github.com/charlescoverdale/readecb) | European Central Bank data (Euro-area IRF panels) |
+| [`yieldcurves`](https://github.com/charlescoverdale/yieldcurves) | Nelson-Siegel and Svensson yield curves |
+| [`inflationkit`](https://github.com/charlescoverdale/inflationkit) | CPI decomposition, persistence, Phillips curve |
+| [`nowcast`](https://github.com/charlescoverdale/nowcast) | Economic nowcasting with bridge equations |
+| [`ivcheck`](https://github.com/charlescoverdale/ivcheck) | IV diagnostics for shock identification |
 
 ## Issues and requests
 
