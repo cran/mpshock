@@ -219,7 +219,7 @@
 #'   Policy Surprises: The Role of Information Shocks." *American
 #'   Economic Journal: Macroeconomics* 12(2): 1-43.
 #'   \doi{10.1257/mac.20180090}. Updated data:
-#'   \url{https://github.com/marekjarocinski/jkshocks_update_fed_202401}.
+#'   \url{https://github.com/marekjarocinski/jkshocks_update_fed}.
 "jarocinski_karadi_mp"
 
 #' Jarocinski-Karadi central bank information shock
@@ -257,7 +257,7 @@
 #'   Policy Surprises: The Role of Information Shocks." *American
 #'   Economic Journal: Macroeconomics* 12(2): 1-43.
 #'   \doi{10.1257/mac.20180090}. Updated data:
-#'   \url{https://github.com/marekjarocinski/jkshocks_update_fed_202401}.
+#'   \url{https://github.com/marekjarocinski/jkshocks_update_fed}.
 "jarocinski_karadi_cbi"
 
 #' Miranda-Agrippino-Ricco informationally-robust MP shock
@@ -358,7 +358,7 @@
 #'   Impact of Monetary Policy at the Zero Lower Bound." *Journal of
 #'   Money, Credit and Banking* 48(2-3): 253-291.
 #'   \doi{10.1111/jmcb.12300}. Data:
-#'   \url{https://www.atlantafed.org/cqer/research/wu-xia-shadow-federal-funds-rate}.
+#'   \url{https://www.atlantafed.org/research-and-data/data/wu-xia-shadow-federal-funds-rate}.
 #'   US Federal Reserve research output; not subject to copyright under
 #'   17 U.S.C. s. 105.
 "wu_xia"

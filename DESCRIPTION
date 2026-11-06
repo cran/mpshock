@@ -1,6 +1,6 @@
 Package: mpshock
 Title: Monetary Policy Shock Series for Empirical Macroeconomics
-Version: 0.1.1
+Version: 0.1.2
 Authors@R: person("Charles", "Coverdale", email = "charlesfcoverdale@gmail.com",
     role = c("aut", "cre", "cph"))
 Description: Provides a curated multi-country collection of monetary
@@ -34,15 +34,15 @@ Language: en-US
 URL: https://charlescoverdale.github.io/mpshock/,
         https://github.com/charlescoverdale/mpshock
 BugReports: https://github.com/charlescoverdale/mpshock/issues
-RoxygenNote: 7.3.3
 Depends: R (>= 4.1.0)
 Imports: cli (>= 3.6.0), stats, utils
 Suggests: curl, spelling, testthat (>= 3.0.0)
 Config/testthat/edition: 3
 LazyData: true
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-09-08 07:04:50 UTC; charlescoverdale
+Packaged: 2026-11-03 08:06:16 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre, cph]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-09-08 09:30:02 UTC
+Date/Publication: 2026-11-06 14:30:02 UTC
